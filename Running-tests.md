@@ -1,6 +1,6 @@
 ## 1. Configure 'phpunit.xml'
  - Navigate to **{project root}/web/core**
- - Copy or rename **phpunit.xml.dist** to **phpunit.xml** to save folder
+ - Copy or rename **phpunit.xml.dist** to **phpunit.xml** to core folder
  - Edit lines **19**, **21**, **23**, example:
 ``` xml
     <!-- Example SIMPLETEST_BASE_URL value: http://localhost -->
